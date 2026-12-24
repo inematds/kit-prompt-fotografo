@@ -22,6 +22,8 @@ For anyone who makes posts, ads, covers, short videos or product pages with AI a
 
 ## What's in the kit
 
+This kit helps you use the language photographers use to prompt AI image and video generators, so you can get closer to a professional look even if you know nothing about photography.
+
 | File | What it's for |
 |---|---|
 | [`cola/camera-e-luz.md`](cola/camera-e-luz.md) | the pocket cheat sheet: shots, angles, lenses in mm, aperture, shutter speed, Kelvin, times of day for light, lighting setups and palettes, each term in plain language with a prompt snippet |

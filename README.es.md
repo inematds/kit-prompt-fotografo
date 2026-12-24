@@ -22,6 +22,8 @@ Para quien hace publicaciones, anuncios, portadas, videos cortos o páginas de p
 
 ## Qué incluye el kit
 
+Este kit te ayuda a pedir imágenes y videos de IA con el lenguaje del fotógrafo para acercarte al aspecto de una foto de profesional, aunque no sepas de fotografía.
+
 | Archivo | Para qué sirve |
 |---|---|
 | [`cola/camera-e-luz.md`](cola/camera-e-luz.md) | la chuleta de bolsillo: planos, ángulos, lentes en mm, apertura, velocidad, Kelvin, horarios de luz, esquemas de iluminación y paletas, cada término en lenguaje sencillo y con un fragmento de prompt |

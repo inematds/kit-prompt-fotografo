@@ -51,6 +51,24 @@ Fotógrafo: Plano de detalhe de um pote de vidro com mel e uma colher de madeira
 4. **Limpe o pedido.** Confira com `cola/sem-negacao.md`: troque "sem X" pelo que deve aparecer e ponha o assunto na primeira frase.
 5. **Gere, olhe e corrija uma coisa por vez.** Se for virar vídeo, use a imagem aprovada e escreva só o movimento, com `cola/imagem-para-video.md`.
 
+## O que vem no kit
+
+Este kit serve para você pedir imagem e vídeo de IA com a linguagem do fotógrafo e chegar mais perto de uma foto de profissional, mesmo sem saber fotografia. Para isso, você recebe:
+
+**As peças principais**
+
+- **[Cola de câmera e luz](cola/camera-e-luz.md)**: explica plano, ângulo, lente, foco, luz e cor em português comum, com um pedaço de prompt para cada termo.
+- **[Cola de imagem para vídeo](cola/imagem-para-video.md)**: ensina a pedir só o movimento, com 5 regras, 8 opções de câmera, um modelo de prompt e ajustes para quando sai errado.
+- **[Cola sem negação](cola/sem-negacao.md)**: mostra como trocar "sem pessoas" pelo que você quer ver, com 10 pares de errado e certo.
+- **[Banco de 20 prompts](prompts/banco.md)**: traz retrato, produto, comida, ambiente e ação, cada prompt na versão comum e na de fotógrafo, para copiar e adaptar.
+
+**O que vem junto**
+
+- **[Imagens do teste do banco](prompts/testes/)**: mostra 38 das 40 imagens geradas no teste; duas ficaram fora por lembrarem marcas de terceiros.
+- **[Três pares antes e depois](exemplos/README.md)**: compara retrato, produto e rua à noite em tamanho grande, com os prompts e o que o gerador não obedeceu.
+- **[Prompts em formato de dados](prompts/banco.json)**: guarda os 20 prompts do banco, nas duas versões, num arquivo organizado que outros programas conseguem ler.
+- **[Programa para refazer o teste](ferramentas/gerar_exemplos.py)**: gera uma imagem para cada prompt de uma lista; precisa de Python e do Codex (a IA da OpenAI) instalado e logado.
+
 ## O processo, do início ao fim
 
 🧠 = você faz · ⚙️ = o script faz · 🤖 = o gerador de IA faz
