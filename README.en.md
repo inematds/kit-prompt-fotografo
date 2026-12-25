@@ -20,6 +20,14 @@ You want your AI images and videos to look like a professional's photos, not "AI
 
 For anyone who makes posts, ads, covers, short videos or product pages with AI and feels the images come out generic. You don't need a camera or any photography knowledge. If you can write a request, you can use the kit.
 
+## How much it costs
+
+The guide and the kit are free and don't charge for use. You only need an image generator and, if you want video, a video generator. They may have a free plan, a subscription or credits: check the price on the official website.
+
+- **🧠 AI:** The AI assistant writes the prompt and the generator creates the image or the video. Each request and each new attempt can use up your plan's limit.
+- **⚙️ Software, no AI:** Reading the cheat sheets and copying the prompts doesn't use any AI. The optional script runs on your computer, but it calls Codex and uses up that plan's limit.
+- **🔌 External service:** The kit doesn't ask for an API key. The image or video generator you choose is an external service and may charge per use or per credit.
+
 ## What's in the kit
 
 This kit helps you use the language photographers use to prompt AI image and video generators, so you can get closer to a professional look even if you know nothing about photography.

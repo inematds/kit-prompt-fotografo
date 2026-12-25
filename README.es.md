@@ -20,6 +20,14 @@ Quieres que tus imágenes y videos de IA parezcan fotos de profesional, no "cosa
 
 Para quien hace publicaciones, anuncios, portadas, videos cortos o páginas de producto con IA y siente que la imagen sale genérica. No necesitas tener cámara ni saber de fotografía. Si sabes escribir un pedido, puedes usar el kit.
 
+## Cuánto cuesta
+
+La guía y el kit son gratis y no cobran por uso. Solo necesitas un generador de imágenes y, si quieres video, un generador de video. Pueden tener plan gratuito, suscripción o créditos: revisa el precio en el sitio oficial.
+
+- **🧠 IA:** El asistente de IA escribe el prompt y el generador crea la imagen o el video. Cada pedido y cada nuevo intento pueden gastar el límite de tu plan.
+- **⚙️ Programa, sin IA:** Leer las guías rápidas y copiar los prompts no gasta IA. El script opcional corre en tu computadora, pero llama a Codex y gasta el límite de su plan.
+- **🔌 Servicio externo:** El kit no pide clave de API. El generador de imágenes o de video que elijas es un servicio externo y puede cobrar por uso o por créditos.
+
 ## Qué incluye el kit
 
 Este kit te ayuda a pedir imágenes y videos de IA con el lenguaje del fotógrafo para acercarte al aspecto de una foto de profesional, aunque no sepas de fotografía.

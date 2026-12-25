@@ -51,6 +51,14 @@ Fotógrafo: Plano de detalhe de um pote de vidro com mel e uma colher de madeira
 4. **Limpe o pedido.** Confira com `cola/sem-negacao.md`: troque "sem X" pelo que deve aparecer e ponha o assunto na primeira frase.
 5. **Gere, olhe e corrija uma coisa por vez.** Se for virar vídeo, use a imagem aprovada e escreva só o movimento, com `cola/imagem-para-video.md`.
 
+## Quanto custa
+
+O guia e o kit são grátis e não cobram por uso. Você só precisa de um gerador de imagem e, se quiser vídeo, de um gerador de vídeo. Eles podem ter plano grátis, assinatura ou crédito: confira o preço no site oficial.
+
+- **🧠 IA:** A IA de conversa escreve o prompt e o gerador cria a imagem ou o vídeo. Cada pedido e cada nova tentativa podem gastar o limite do seu plano.
+- **⚙️ Programa, sem IA:** Ler as colas e copiar os prompts não gasta IA. O script opcional roda no computador, mas chama o Codex e gasta o limite do plano dele.
+- **🔌 Serviço externo:** O kit não pede chave de API. O gerador de imagem ou de vídeo que você escolher é um serviço externo e pode cobrar por uso ou crédito.
+
 ## O que vem no kit
 
 Este kit serve para você pedir imagem e vídeo de IA com a linguagem do fotógrafo e chegar mais perto de uma foto de profissional, mesmo sem saber fotografia. Para isso, você recebe:
